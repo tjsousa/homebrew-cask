@@ -1,6 +1,6 @@
 cask "dualrex" do
-  version "0.1.0"
-  sha256 "1db64946760d2522502507435f2c4c382ac9cf14f1c819380eb526923ed1339b"
+  version "0.1.1"
+  sha256 "ccf62c517e8ee8b11e2545e1a07831cb97365c8698698378b6ca346e5a1d763a"
 
   url "https://github.com/tjsousa/dualrex/releases/download/v#{version}/DualRex-#{version}.zip"
   name "DualRex"
@@ -20,9 +20,9 @@ cask "dualrex" do
   uninstall quit: "com.tjsousa.dualrex"
 
   caveats <<~EOS
-    DualRex is in beta and not notarized by Apple yet. On first launch macOS blocks it:
-    open System Settings → Privacy & Security and click "Open Anyway". Then allow DualRex
-    under Accessibility. Each update may need Accessibility allowed again.
+    DualRex is in beta and not notarized by Apple yet. Open it once; macOS blocks it, so
+    click Done. Then in System Settings → Privacy & Security, scroll to Security and click
+    "Open Anyway". Allow DualRex under Accessibility. Updates may need Accessibility again.
   EOS
 
   zap trash: [
